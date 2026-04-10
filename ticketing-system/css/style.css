@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc;
+    color: #1e293b;
+    display: flex; justify-content: center;
+    padding: 40px 20px; margin: 0;
+}
+
+.container {
+    background-color: #ffffff; padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 100%; max-width: 600px; /* Wider for the big text box */
+}
+
+h2 { margin-top: 0; margin-bottom: 20px; }
+
+form { display: flex; flex-direction: column; gap: 15px; }
+
+label { font-weight: 600; font-size: 0.9rem; margin-bottom: -10px; }
+
+input, textarea {
+    width: 100%; padding: 12px;
+    border: 1px solid #e2e8f0; border-radius: 6px;
+    font-family: 'Inter', sans-serif; box-sizing: border-box;
+}
+textarea { min-height: 150px; resize: vertical; }
+input:focus, textarea:focus { outline: none; border-color: #2563eb; }
+
+button {
+    background-color: #2563eb; color: white;
+    font-weight: 600; padding: 12px;
+    border: none; border-radius: 6px; cursor: pointer;
+}
+button:hover { background-color: #1d4ed8; }
+
+a { color: #2563eb; text-decoration: none; font-weight: 600; margin-top: 20px; display: inline-block;}
+a:hover { text-decoration: underline; }

@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; color: #1e293b;
+    display: flex; flex-direction: column; align-items: center;
+    padding: 40px 20px; margin: 0;
+}
+
+.container {
+    background-color: #ffffff; padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    width: 100%; max-width: 900px; /* Wide enough for tables */
+}
+
+h2 { margin-top: 0; }
+
+a {
+    background-color: #10b981; color: white; /* Green submit button */
+    padding: 10px 15px; text-decoration: none;
+    border-radius: 6px; font-weight: 600; display: inline-block;
+    margin-bottom: 20px;
+}
+a:hover { background-color: #059669; }
+
+table { width: 100%; border-collapse: collapse; border-radius: 8px; overflow: hidden; }
+th, td { padding: 15px; text-align: left; border-bottom: 1px solid #e2e8f0; }
+th { background-color: #f1f5f9; font-weight: 600; color: #64748b; font-size: 0.85rem; text-transform: uppercase; }
+tr:hover { background-color: #f8fafc; }
